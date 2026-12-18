@@ -1,0 +1,33 @@
+.titlebar {
+    display: flex;
+    padding: 22px 0px;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+    background: var(--titlebarBG);
+}
+
+.title {
+    color: var(--titleText);
+    font-family: "BoxPixies", sans-serif;
+    font-size: 73px;
+}
+
+.title-icon {
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    &:hover {
+        filter: invert(1);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .titlebar {
+        gap: 10px;
+    }
+
+    .title {
+        font-size: 53px;
+    }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>Kawaii Word Generator</title>
+        <!-- Browser Metadata -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <!-- Search Engine Metadata -->
+        <meta name="author" content="Moebytes">
+        <meta name="description" content="Kawaii Word Generator">
+        <meta name="keywords" content="kawaii, moe, cute, words">
+    </head>
+    <body>
+        <script>
+            (function(){
+              var redirect = sessionStorage.redirect
+              delete sessionStorage.redirect
+              if (redirect && redirect != location.href) {
+                history.replaceState(null, null, redirect)
+              }
+            })()
+        </script>
+        <div id="app"></div>
+        <noscript>You need to enable JavaScript to visit this website.</noscript>
+    </body>
+</html>

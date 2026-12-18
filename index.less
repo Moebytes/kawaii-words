@@ -1,0 +1,89 @@
+@font-face {
+    font-family: "BestTen-CRT";
+    src: url("assets/fonts/BestTen-CRT.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "BoxPixies";
+    src: url("assets/fonts/BoxPixies.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Happy Marker";
+    src: url("assets/fonts/HappyMarker.ttf") format("truetype");
+}
+
+:root {
+	--bg: #ffffff;
+	--titlebarBG: #ff69b2;
+	--buttonStroke: #ff3ea5;
+	--buttonBG: #ff97ce;
+	--titleText: #ffffff;
+	--text: #000000;
+	--buttonText: #000000;
+}
+
+.dark-theme {
+	--bg: #000000;
+	--titlebarBG: #ff69b2;
+	--buttonStroke: #ff3ea5;
+	--buttonBG: #ff97ce;
+	--titleText: #ffffff;
+	--text: #ffffff;
+	--buttonText: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    scrollbar-color: #5a5a5a #000000;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    background-color: var(--bg);
+    position: relative;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+::selection {
+    background-color: #ffbfe1;
+}
+
+::-webkit-scrollbar {
+    width: 1vw;
+}
+  
+::-webkit-scrollbar-track {
+    background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #5a5a5a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #303030;
+}
+
+img {
+    user-select: none;
+}
+
+@media screen and (max-width: 500px) {
+    html {
+        overflow-x: hidden;
+    }
+}
