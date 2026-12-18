@@ -5,7 +5,7 @@
   "main": "dist/server.js",
   "scripts": {
     "start": "rsbuild dev",
-    "build": "rsbuild build && npm run cname && npm run postfix",
+    "build": "rsbuild build && npm run postfix",
     "postfix": "node postfix.js"
   },
   "keywords": [
