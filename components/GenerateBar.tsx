@@ -1,10 +1,14 @@
 import React from "react"
 import "./styles/generatebar.less"
 
-const GenerateBar: React.FunctionComponent = () => {
+interface Props {
+    setTrigger: React.Dispatch<React.SetStateAction<boolean>>
+}
+
+const GenerateBar: React.FunctionComponent<Props> = ({setTrigger}) => {
     return (
         <div className="generatebar">
-            <button className="generate-button">Generate</button>
+            <button className="generate-button" onClick={() => setTrigger(true)}>Generate</button>
         </div>
     )
 }
